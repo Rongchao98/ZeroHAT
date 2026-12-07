@@ -8,7 +8,7 @@ ZeroHAT learns from source-region human activity traces (HATs) and generates tim
 
 [![Overview of the ZeroHAT framework](assets/framework.png)](assets/framework.pdf)
 
-**Data privacy:** The original experimental dataset is sensitive and is not distributed. No real traces, real-derived example traces, pretrained weights, or experiment artifacts are included. Every example under `examples/toy/` is entirely fictional. Use data you are authorized to process.
+**Data privacy:** The original experimental dataset (Veraset movement) is private and is not distributed. No real traces, real-derived example traces, pretrained weights, or experiment artifacts are included. Every example under `examples/toy/` is entirely fictional. Use data you are authorized to process.
 
 ## Install
 
