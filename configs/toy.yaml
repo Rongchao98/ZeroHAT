@@ -1,0 +1,33 @@
+# CPU smoke test only; not a research training configuration.
+support_mode: popularity_cell_flow
+train_split: train
+eval_split: val
+seed: 42
+candidate:
+  candidate_mode: hybrid_64_supply_heavy
+  k_total: 16
+model:
+  backbone_backend: gru_fallback
+  d_model: 32
+  n_layers: 1
+  dropout: 0.0
+  max_len: 16
+  num_options: 4
+  law_energy_mode: support_fusion
+training:
+  epochs: 1
+  batch_size: 16
+  lr: 0.0003
+  mixed_precision: false
+  num_workers: 0
+  max_train_events_per_city: 200
+  max_eval_events_per_city: 100
+  partial_label_training: true
+behavior:
+  epochs: 1
+  batch_size: 32
+  hidden_dim: 32
+  dropout: 0.0
+  lr: 0.0008
+  weight_decay: 0.0001
+  max_train_events_per_city: 200

@@ -1,0 +1,10 @@
+{"events":[{"poi_id":"a_home","minute":420},{"poi_id":"a_work","minute":540},{"poi_id":"a_cafe","minute":720},{"poi_id":"a_work","minute":810},{"poi_id":"a_home","minute":1080}]}
+{"events":[{"poi_id":"a_home","minute":450},{"poi_id":"a_work","minute":555},{"poi_id":"a_diner","minute":735},{"poi_id":"a_work","minute":840},{"poi_id":"a_home","minute":1110}]}
+{"events":[{"poi_id":"a_home","minute":405},{"poi_id":"a_cafe","minute":480},{"poi_id":"a_work","minute":570},{"poi_id":"a_cafe","minute":750},{"poi_id":"a_home","minute":1095}]}
+{"events":[{"poi_id":"a_home","minute":435},{"poi_id":"a_work","minute":540},{"poi_id":"a_work","minute":630},{"poi_id":"a_cafe","minute":720},{"poi_id":"a_work","minute":825},{"poi_id":"a_home","minute":1080}]}
+{"events":[{"poi_id":"a_home","minute":510},{"poi_id":"a_diner","minute":660},{"poi_id":"a_cafe","minute":870},{"poi_id":"a_diner","minute":990},{"poi_id":"a_home","minute":1170}]}
+{"events":[{"poi_id":"a_home","minute":465},{"poi_id":"a_work","minute":570},{"poi_id":"a_cafe","minute":735},{"poi_id":"a_work","minute":855},{"poi_id":"a_home","minute":1125}]}
+{"events":[{"poi_id":"a_home","minute":420},{"poi_id":"a_cafe","minute":495},{"poi_id":"a_work","minute":555},{"poi_id":"a_diner","minute":780},{"poi_id":"a_home","minute":1080}]}
+{"events":[{"poi_id":"a_home","minute":480},{"poi_id":"a_work","minute":600},{"poi_id":"a_cafe","minute":780},{"poi_id":"a_work","minute":900},{"poi_id":"a_cafe","minute":1020},{"poi_id":"a_home","minute":1140}]}
+{"events":[{"poi_id":"a_home","minute":540},{"poi_id":"a_cafe","minute":690},{"poi_id":"a_home","minute":840},{"poi_id":"a_diner","minute":1020},{"poi_id":"a_home","minute":1200}]}
+{"events":[{"poi_id":"a_home","minute":390},{"poi_id":"a_work","minute":525},{"poi_id":"a_cafe","minute":705},{"poi_id":"a_work","minute":795},{"poi_id":"a_home","minute":1065}]}

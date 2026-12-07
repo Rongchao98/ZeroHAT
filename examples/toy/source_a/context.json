@@ -1,0 +1,11 @@
+{
+  "provenance": {"catalog": "Entirely fictional toy POIs", "cell_flows": "Hand-written toy weights", "popularity": "Hand-written toy weights"},
+  "pois": [
+    {"id": "a_home", "cell_id": "west", "category": "home", "latitude": 10.00, "longitude": 20.00, "popularity": 8},
+    {"id": "a_work", "cell_id": "east", "category": "work", "latitude": 10.01, "longitude": 20.02, "popularity": 6},
+    {"id": "a_cafe", "cell_id": "east", "category": "food", "latitude": 10.02, "longitude": 20.02, "popularity": 4},
+    {"id": "a_diner", "cell_id": "west", "category": "food", "latitude": 10.00, "longitude": 20.01, "popularity": 2}
+  ],
+  "cell_flows": [{"origin": "west", "destination": "east", "weight": 8}, {"origin": "east", "destination": "west", "weight": 6}],
+  "profiles": {"census": {"toy_density": 0.3, "toy_mix": 0.7}, "road": {"toy_connectivity": 0.4, "toy_access": 0.8}, "osm": {"toy_food_share": 0.5, "toy_work_share": 0.3}}
+}

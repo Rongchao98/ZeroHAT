@@ -1,0 +1,12 @@
+include README.md LICENSE pyproject.toml
+recursive-include configs *.yaml
+recursive-include docs *.md
+recursive-include assets *.png *.pdf
+recursive-include examples/toy *.json *.jsonl
+recursive-include tests *.py
+global-exclude *.py[cod] *.pkl *.pt *.pth .env .env.*
+prune data
+prune runs
+prune checkpoints
+prune .git
+prune .ruff_cache

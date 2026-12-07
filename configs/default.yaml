@@ -1,0 +1,45 @@
+# Explicitly records the backend of the archived experiment implementation.
+# Use mamba_ssm only with a compatible CUDA installation and retrain the model.
+source_cities: []
+target_cities: []
+support_mode: popularity_cell_flow
+train_split: train
+eval_split: val
+seed: 42
+candidate:
+  candidate_mode: hybrid_64_supply_heavy
+  k_total: 256
+model:
+  backbone_backend: gru_fallback
+  d_model: 128
+  n_layers: 4
+  dropout: 0.1
+  max_len: 64
+  num_options: 8
+  law_energy_mode: support_fusion
+training:
+  epochs: 3
+  batch_size: 256
+  lr: 0.0003
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  mixed_precision: true
+  num_workers: 2
+  max_train_events_per_city: 240000
+  max_eval_events_per_city: 10000
+  partial_label_training: true
+loss:
+  lambda_cat: 0.2
+  lambda_gap: 0.2
+  lambda_time: 0.2
+  lambda_cell: 0.3
+  lambda_repeat: 0.1
+  lambda_option: 0.01
+behavior:
+  epochs: 16
+  batch_size: 2048
+  hidden_dim: 96
+  dropout: 0.05
+  lr: 0.0008
+  weight_decay: 0.0001
+  max_train_events_per_city: 160000
