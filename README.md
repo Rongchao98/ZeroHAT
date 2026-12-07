@@ -1,6 +1,6 @@
 # ZeroHAT
 
-Official code for **ZeroHAT: Behavior-Conditioned Zero-Shot Human Activity Trace Generation**, accepted at **AAAI 2027**.
+Official code for **ZeroHAT: Behavior-Conditioned Zero-Shot Human Activity Trace Generation (AAAI2027)**.
 
 [arXiv:2609.20310](https://arxiv.org/abs/2609.20310)
 
